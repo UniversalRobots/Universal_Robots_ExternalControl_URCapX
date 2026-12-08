@@ -11,6 +11,6 @@
   "private": true,
   "dependencies": {},
   "devDependencies": {
-    "rimraf": "^5.0.7"
+    "rimraf": "6.1.4"
   }
 }
